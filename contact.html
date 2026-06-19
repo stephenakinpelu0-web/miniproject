@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contact | MyFare</title>
+        <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>MyFare &copy;</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="fare.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="process.html">How It Works</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- Contact -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <img src="contact.png" alt="Contact illustration" class="contact-image">
+                        <h2>Get In Touch</h2>
+                        <p>Want to bring MyFare to your class or institution? Reach out and we'll set you up with an admin account.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <strong>Email:</strong>
+                                <span>admin@myfare.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <strong>Phone:</strong>
+                                <span>(234) 704 350 2799</span>
+                            </div>
+                            <div class="contact-item">
+                                <strong>Address:</strong>
+                                <span>123 Business Ave, Suite 100<br>Lagos, Nigeria</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form action="mailto:admin@myfare.com" method="post" enctype="text/plain">
+                            <div class="form-group">
+                                <input type="text" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <select name="role">
+                                    <option value="" disabled selected>Your Role</option>
+                                    <option value="donor">I want to donate</option>
+                                    <option value="student">I need fare support</option>
+                                    <option value="admin">I'm a class rep / admin</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+<footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MyFare</h3>
+                    <p>Anonymous transport support for students who need it, powered by classmates who care.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="fare.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="process.html">How It Works</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/stephen-akinpelu-ayanwale-633374372" target="_blank">LinkedIn</a>
+                        <a href="https://www.x.com/myfare" target="_blank">Twitter</a>
+                        <a href="https://www.instagram.com/myfare" target="_blank">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 MyFare. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    </body>
+    <script>
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            navToggle.classList.toggle('active');
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    navMenu.classList.remove('active');
+                    navToggle.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</html>
